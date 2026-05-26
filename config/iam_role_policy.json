@@ -1,0 +1,19 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": [
+                "timestream:WriteRecords"
+            ],
+            "Resource": "arn:aws:timestream:us-east-1:*:database/clab-database/table/clab-table"
+        },
+        {
+            "Effect": "Allow",
+            "Action": [
+                "timestream:DescribeEndpoints"
+            ],
+            "Resource": "*"
+        }
+    ]
+}
